@@ -1,0 +1,18 @@
+{
+  "name": "gas-oracle-api",
+  "version": "1.0.0",
+  "description": "Real-Time Gas & Inclusion Probability Oracle — Lucid Agent paid API",
+  "scripts": {
+    "test": "bun test",
+    "dev": "bun run src/app.ts"
+  },
+  "dependencies": {
+    "hono": "^4",
+    "zod": "^3",
+    "uuid": "^9"
+  },
+  "devDependencies": {
+    "bun-types": "latest",
+    "@types/uuid": "^9"
+  }
+}
